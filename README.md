@@ -1,16 +1,36 @@
-## Hi there 👋
+## 👋 Hi there, I'm Motheo
 
-<!--
-**MotheoRampoko/MotheoRampoko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring software developer from South Africa with a passion for building practical software and continuously improving my skills.
 
-Here are some ideas to get you started:
+I enjoy solving problems through code and creating projects that help me learn something new with every build.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm Working On
+
+* Building practical software projects
+* Improving my problem-solving skills
+* Growing my software development knowledge
+* Creating a portfolio of real-world applications
+
+## 🛠️ Tech Stack
+
+* Python
+* Git
+* GitHub
+
+## 📚 Currently Learning
+
+I'm always exploring new technologies and improving my understanding of software development.
+
+## 🎯 Long-Term Goals
+
+* Build software that solves real problems
+* Contribute to open-source projects
+* Continue learning new programming languages and technologies
+* Grow into a professional software developer
+
+## 📈 GitHub
+
+You'll find a collection of projects here that document my learning journey and showcase the skills I'm developing.
+
+Thanks for stopping by!
+
